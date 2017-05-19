@@ -14,4 +14,4 @@ La arquitectura que dará calidad a la aplicación es MVC
                                                                                 |
                                                                                (_)<-BD
 
-Entre View y controller podría ir un JSON o un array que conecte ambas partes
+Entre View y controller podría ir un JSON o un array o web service que conecte ambas partes
